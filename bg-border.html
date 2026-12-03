@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Background properties</title>
+	<style> 
+       .divclass{
+         width: 300px;
+         height: 300px;
+         border: 1px solid red;
+         background-image: url(panda.jpeg);
+         background-repeat: repeat-x;
+         background-size: 150px;
+       }
+
+       .tableclass{
+         height: 200px;
+         width: 200px;
+         border-collapse: collapse;
+       }
+
+       table, td, th {
+       	border: 1px solid black;
+       	padding: 20px;
+       }
+
+	</style>
+
+</head>
+<body>
+  <div class="divclass">
+  	
+  	<table class="tableclass">
+  		
+  		<tr>
+  			<th>Name</th><th>Subject</th>
+  		</tr>
+
+  		<tr><td>Amit</td><td>Math</td></tr>
+
+  		<tr><td>Ankur</td><td>Computer</td></tr>
+
+  	</table>
+  </div>
+</body>
+</html>
